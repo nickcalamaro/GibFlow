@@ -27,10 +27,20 @@ keywords: ["Gib Flow help", "Gib Flow FAQ", "Gibraltar mobility app support", "s
 
 Welcome to the Gib Flow Help Centre. Here you'll find answers to common questions about using the app, navigating Gibraltar, secure bicycle parking, employer facilities, payments and transport information.
 
-## About Gib Flow
+<ul class="gf-quicknav not-prose">
+  <li><a href="#about-gib-flow">About Gib Flow</a></li>
+  <li><a href="#secure-bicycle-parking">Secure bicycle parking</a></li>
+  <li><a href="#employer-facilities">Employer facilities</a></li>
+  <li><a href="#payments">Payments</a></li>
+  <li><a href="#bus-navigation">Bus &amp; navigation</a></li>
+  <li><a href="#account-technical">Account &amp; technical</a></li>
+  <li><a href="#contact-support">Contact support</a></li>
+</ul>
 
-### What is Gib Flow?
+## About Gib Flow {#about-gib-flow}
 
+{{< accordion >}}
+{{% accordion-item title="What is Gib Flow?" open="true" %}}
 Gib Flow is a mobility and discovery app designed to help residents and visitors navigate Gibraltar more easily. It brings together useful local information and services in one place, including:
 
 - Bus stops, routes and live bus information
@@ -39,9 +49,8 @@ Gib Flow is a mobility and discovery app designed to help residents and visitors
 - Navigation and key wayfinder points
 - Accessible facilities and essential services
 - Local businesses, restaurants and places of interest
-
-### How do I create an account?
-
+{{% /accordion-item %}}
+{{% accordion-item title="How do I create an account?" %}}
 {{< store-badges align="start" >}}
 
 1. Download Gib Flow from your app store.
@@ -50,25 +59,23 @@ Gib Flow is a mobility and discovery app designed to help residents and visitors
 4. Enter your details and verify your email address.
 
 You must be at least 16 years old to register independently. Users under 18 require parental or guardian permission.
-
-### Do I need an account to use the app?
-
+{{% /accordion-item %}}
+{{% accordion-item title="Do I need an account to use the app?" %}}
 You can browse general navigation and local information without creating an account. However, an account is required for features such as secure bicycle parking bookings and digital facility access.
+{{% /accordion-item %}}
+{{< /accordion >}}
 
----
+## Secure Bicycle Parking {#secure-bicycle-parking}
 
-## Secure Bicycle Parking
-
-### How do I book a secure bicycle parking space?
-
+{{< accordion >}}
+{{% accordion-item title="How do I book a secure bicycle parking space?" %}}
 1. Open the app and select a participating facility.
 2. Choose your preferred date and time.
 3. Confirm your booking and complete payment, if applicable.
 
 You will receive confirmation in the app.
-
-### How does digital access work?
-
+{{% /accordion-item %}}
+{{% accordion-item title="How does digital access work?" %}}
 Your smartphone acts as a digital key. When you arrive:
 
 1. Open the booking in the app.
@@ -76,25 +83,21 @@ Your smartphone acts as a digital key. When you arrive:
 3. Follow the on-screen instructions.
 
 Access is valid only for the duration of your booking.
-
-### Is my bicycle guaranteed to be safe?
-
+{{% /accordion-item %}}
+{{% accordion-item title="Is my bicycle guaranteed to be safe?" %}}
 We implement secure access controls, but no facility can guarantee zero risk. You are responsible for locking your bicycle appropriately inside the facility.
-
-### What happens if I arrive late?
-
+{{% /accordion-item %}}
+{{% accordion-item title="What happens if I arrive late?" %}}
 Your booking remains valid for the time slot reserved. If you miss your booked period entirely, refunds may not be available unless stated otherwise in the booking terms.
-
-### What if the facility does not unlock?
-
+{{% /accordion-item %}}
+{{% accordion-item title="What if the facility does not unlock?" %}}
 - Ensure you have an active booking.
 - Confirm Bluetooth, internet, and location services are enabled.
 - Refresh the app and try again.
 
 If the issue persists, contact support immediately at [info@gibflow.gi](mailto:info@gibflow.gi).
-
-### What items are prohibited in secure facilities?
-
+{{% /accordion-item %}}
+{{% accordion-item title="What items are prohibited in secure facilities?" %}}
 You must not store:
 
 - Hazardous materials or flammable substances
@@ -102,90 +105,80 @@ You must not store:
 - Non-mobility related items
 
 Facilities are for bicycles, e-scooters, and approved mobility devices only.
-
-### Can I extend my booking?
-
+{{% /accordion-item %}}
+{{% accordion-item title="Can I extend my booking?" %}}
 If space is available, you may extend your booking through the app before your session expires.
-
-### Can I share my booking with someone else?
-
+{{% /accordion-item %}}
+{{% accordion-item title="Can I share my booking with someone else?" %}}
 No. Access is linked to your account and must not be shared. Sharing access may result in suspension of your account.
-
-### What if I notice damage or suspicious activity?
-
+{{% /accordion-item %}}
+{{% accordion-item title="What if I notice damage or suspicious activity?" %}}
 Report it immediately through the app (if reporting is enabled) or contact our support team.
+{{% /accordion-item %}}
+{{< /accordion >}}
 
----
+## Employer & Private Facilities {#employer-facilities}
 
-## Employer & Private Facilities
-
-### My employer offers secure bike parking through Gib Flow — how do I access it?
-
+{{< accordion >}}
+{{% accordion-item title="My employer offers secure bike parking through Gib Flow — how do I access it?" %}}
 Your employer will provide registration instructions. Once registered:
 
 1. Log into your Gib Flow account.
 2. Navigate to **My Facilities**.
 3. Book and unlock as permitted under your company's arrangement.
-
-### Who manages the facility?
-
+{{% /accordion-item %}}
+{{% accordion-item title="Who manages the facility?" %}}
 The physical facility is operated by your employer or the designated site operator. Gib Flow provides the digital booking and access platform.
-
-### Can employers customise access?
-
+{{% /accordion-item %}}
+{{% accordion-item title="Can employers customise access?" %}}
 Yes. Employers may configure:
 
 - Access hours and capacity limits
 - User permissions
 - Internal booking rules
+{{% /accordion-item %}}
+{{< /accordion >}}
 
----
+## Payments {#payments}
 
-## Payments
-
-### How do I pay for secure parking?
-
+{{< accordion >}}
+{{% accordion-item title="How do I pay for secure parking?" %}}
 Payments can be made in-app using approved digital payment methods.
-
-### Are bookings refundable?
-
+{{% /accordion-item %}}
+{{% accordion-item title="Are bookings refundable?" %}}
 Refund policies depend on the facility and booking type. Full details will be shown before you confirm a booking.
+{{% /accordion-item %}}
+{{< /accordion >}}
 
----
+## Bus & Navigation {#bus-navigation}
 
-## Bus & Navigation
-
-### Does the app show bus routes?
-
+{{< accordion >}}
+{{% accordion-item title="Does the app show bus routes?" %}}
 Yes. Gib Flow provides bus stop locations and route information across Gibraltar.
-
-### Will the app show real-time bus tracking?
-
+{{% /accordion-item %}}
+{{% accordion-item title="Will the app show real-time bus tracking?" %}}
 We are working towards integrating real-time tracking in partnership with local transport operators. Once available, you will be able to:
 
 - View live bus locations
 - Receive notifications when your bus is approaching
 - Get updates on delays
-
-### Why might bus information be inaccurate?
-
+{{% /accordion-item %}}
+{{% accordion-item title="Why might bus information be inaccurate?" %}}
 Bus data may rely on third-party systems. Delays, traffic conditions, or technical issues can affect accuracy. Always allow extra time when planning important journeys.
+{{% /accordion-item %}}
+{{< /accordion >}}
 
----
+## Account & Technical {#account-technical}
 
-## Account & Technical
-
-### I forgot my password — what should I do?
-
+{{< accordion >}}
+{{% accordion-item title="I forgot my password — what should I do?" %}}
 1. Select **Forgot Password** on the login screen.
 2. Follow the reset instructions sent to your email.
-
-### How do I update my account details?
-
+{{% /accordion-item %}}
+{{% accordion-item title="How do I update my account details?" %}}
 Go to **Account Settings** in the app to update your email address, contact details, and payment methods.
-
-### The app is not working properly. What should I do?
-
+{{% /accordion-item %}}
+{{% accordion-item title="The app is not working properly. What should I do?" %}}
 Try the following steps:
 
 1. Restart the app.
@@ -194,14 +187,13 @@ Try the following steps:
 4. Restart your device.
 
 If the issue continues, contact support.
-
-### Does Gib Flow track my location?
-
+{{% /accordion-item %}}
+{{% accordion-item title="Does Gib Flow track my location?" %}}
 Location data may be used to provide navigation features and facility access — but only where you grant permission in your device settings. You can revoke permission at any time. For full details, see our [Privacy Policy](/privacy/).
+{{% /accordion-item %}}
+{{< /accordion >}}
 
----
-
-## Contact Support
+## Contact Support {#contact-support}
 
 <div class="card bg-base-200 not-prose mt-2">
   <div class="card-body">

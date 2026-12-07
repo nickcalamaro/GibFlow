@@ -602,3 +602,107 @@ body.list {
 .gf-feature-body {
   padding: 1.1rem;
 }
+
+/* =============================================================================
+   Article pages — Help Centre, Privacy, Terms, Cookies
+   Readability and heading hierarchy for long-form pages, scoped to
+   .post-content (PaperMod's single-page wrapper) so the homepage and
+   full-bleed pages are untouched. Unlayered, so these beat @layer papermod.
+   ============================================================================= */
+
+.post-content {
+  line-height: 1.7;
+}
+
+/* Section headings: larger, heavier, with a hairline rule underneath so
+   each topic reads as a clear break in the page (docs-site convention). */
+.post-content h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin-top: 2.75rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--color-base-300);
+  scroll-margin-top: 5.5rem;
+}
+
+.post-content h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.post-content li {
+  margin-block: 0.35rem;
+}
+
+/* Brand-tinted list markers */
+.post-content ul {
+  padding-left: 1.4rem;
+}
+.post-content li::marker {
+  color: var(--color-primary);
+}
+
+/* How-to steps: numbered stepper instead of a plain ol */
+.post-content ol {
+  counter-reset: gf-step;
+  list-style: none;
+  padding-left: 0;
+}
+.post-content ol > li {
+  counter-increment: gf-step;
+  position: relative;
+  padding-left: 2.4rem;
+  margin-block: 0.65rem;
+}
+.post-content ol > li::before {
+  content: counter(gf-step);
+  position: absolute;
+  left: 0;
+  top: 0.15em;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: color-mix(in oklab, var(--color-primary) 10%, var(--color-base-100));
+}
+
+/* "Browse by topic" quick-nav on the Help Centre: neutral outline pills
+   that jump to section anchors. */
+.gf-quicknav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding-left: 0;
+  margin-block: 1.25rem;
+}
+.gf-quicknav li {
+  margin: 0;
+}
+.gf-quicknav li::marker {
+  content: none;
+}
+.gf-quicknav a {
+  display: inline-block;
+  padding: 0.3rem 0.85rem;
+  border: 1px solid var(--color-base-300);
+  border-radius: 999px;
+  background: var(--color-base-100);
+  color: var(--color-base-content);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-base-300);
+  box-shadow: none;
+}
+.gf-quicknav a:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
