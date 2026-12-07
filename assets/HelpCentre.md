@@ -16,7 +16,7 @@ It provides:
 How do I create an account?
     1. Download the app from your app store.
     2. Open the app and select Create Account.
-    3. Pay the one off fee of £1.69
+    3. Pay the one off fee of £2.99
     4. Enter your details and verify your email.
 You must be at least 16 years old to register without parental consent. 
 Do I need an account to use the app?

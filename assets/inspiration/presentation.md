@@ -291,7 +291,7 @@ sustains itself.
 
 ➤ Business advertising & listings
 
-➤ App downloads (£1.69 one off fee)
+➤ App downloads (£2.99 one off fee)
 
 ➤ Future secure bicycle parking integration
 

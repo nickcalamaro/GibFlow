@@ -19,7 +19,7 @@ You acknowledge that:
     • Gib Flow does not guarantee accuracy, completeness, or uninterrupted availability of transport data.
 Users should independently verify critical travel information.
 Fees and Payments
-Certain services may require payment. (one-time fee of 1.69)
+Certain services may require payment. (one-time fee of £2.99)
 By making a booking, you agree to:
     • Pay all applicable fees displayed at the time of booking
     • Provide valid payment information

@@ -2,7 +2,7 @@
 title: "Help Centre"
 description: "Get help with Gib Flow — Gibraltar's smart mobility app. Find answers about secure bicycle parking, bus routes, account setup, payments, and employer facilities."
 date: 2026-02-23
-lastmod: 2026-11-10
+lastmod: 2026-12-07
 sitemap:
   priority: 0.6
   changefreq: monthly
@@ -19,47 +19,41 @@ keywords: ["Gib Flow help", "Gib Flow FAQ", "Gibraltar mobility app support", "s
       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
     </svg>
     <div>
-      <p class="font-medium">Can't find the answer you need?</p>
-      <p class="text-sm opacity-80">Email <a href="mailto:info@gibflow.gi" class="link link-primary font-medium">info@gibflow.gi</a> or call <a href="tel:+35020050100" class="link link-primary font-medium">+350 200 50100</a> — Mon to Fri, 9am–5pm.</p>
+      <p class="font-medium">Need further assistance?</p>
+      <p class="text-sm opacity-80">Contact us at <a href="mailto:info@gibflow.gi" class="link link-primary font-medium">info@gibflow.gi</a>.</p>
     </div>
   </div>
 </div>
 
-Welcome to the Gib Flow Help Centre. Gib Flow is in early access on the App Store and Google Play. The official launch is December 2026. Here you'll find guidance on navigation features, secure bicycle parking, employer facilities, payments, and bus information across Gibraltar.
+Welcome to the Gib Flow Help Centre. Here you'll find answers to common questions about using the app, navigating Gibraltar, secure bicycle parking, employer facilities, payments and transport information.
 
-## General
+## About Gib Flow
 
 ### What is Gib Flow?
 
-Gib Flow is a mobility app designed to help residents and visitors navigate Gibraltar more efficiently.
+Gib Flow is a mobility and discovery app designed to help residents and visitors navigate Gibraltar more easily. It brings together useful local information and services in one place, including:
 
-It provides:
-
-- Key wayfinder points across Gibraltar
-- Cycle parking locations
-- Bus stops and routes
-- Secure bicycle parking booking
-- Employer-hosted parking access
-- Real-time bus tracking and notifications *(coming soon)*
+- Bus stops, routes and live bus information
+- Public car parks and EV charging points
+- Bicycle parking locations and secure parking facilities
+- Navigation and key wayfinder points
+- Accessible facilities and essential services
+- Local businesses, restaurants and places of interest
 
 ### How do I create an account?
 
 {{< store-badges align="start" >}}
 
-1. Download the app from the App Store or Google Play.
+1. Download Gib Flow from your app store.
 2. Open the app and select **Create Account**.
-3. Pay the one-off fee of £1.69.
-4. Enter your details and verify your email.
+3. Pay the one-off download fee of £2.99.
+4. Enter your details and verify your email address.
 
-You must be at least 16 years old to register without parental consent.
+You must be at least 16 years old to register independently. Users under 18 require parental or guardian permission.
 
 ### Do I need an account to use the app?
 
-You can view basic navigation and transport information without an account. However, you must create an account to:
-
-- Book secure bicycle parking
-- Access digital unlocking features
-- Manage employer-hosted facilities
+You can browse general navigation and local information without creating an account. However, an account is required for features such as secure bicycle parking bookings and digital facility access.
 
 ---
 
@@ -67,10 +61,9 @@ You can view basic navigation and transport information without an account. Howe
 
 ### How do I book a secure bicycle parking space?
 
-1. Open the app.
-2. Select a participating secure facility.
-3. Choose your date and time.
-4. Confirm and complete payment (if applicable).
+1. Open the app and select a participating facility.
+2. Choose your preferred date and time.
+3. Confirm your booking and complete payment, if applicable.
 
 You will receive confirmation in the app.
 
@@ -224,7 +217,7 @@ Location data may be used to provide navigation features and facility access —
       </div>
       <div class="flex items-center gap-2">
         <span>📍</span>
-        <address class="not-italic">12/1 Collage Lane, Main St, Gibraltar</address>
+        <address class="not-italic">12/1 Collage Lane, Main Street, Gibraltar</address>
       </div>
       <div class="flex items-center gap-2">
         <span>🕐</span>

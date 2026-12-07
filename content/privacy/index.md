@@ -30,11 +30,11 @@ Gib Flow Ltd is the data controller responsible for your personal data.
 
 <div class="card bg-base-200 not-prose my-4">
   <div class="card-body">
-    <p class="font-semibold text-base-content mb-1">Data Controller</p>
+    <p class="font-semibold text-base-content mb-1">Registered Address</p>
     <address class="not-italic text-sm text-base-content/80 leading-relaxed">
       <strong>Gib Flow Ltd</strong><br>
-      12/1 Collage Lane, Main St, Gibraltar<br>
-      <a href="mailto:info@gibflow.gi" class="link link-primary">info@gibflow.gi</a>
+      12/1 Collage Lane, Main Street, Gibraltar<br>
+      Email: <a href="mailto:info@gibflow.gi" class="link link-primary">info@gibflow.gi</a>
     </address>
   </div>
 </div>
@@ -43,64 +43,25 @@ If you have any questions about this Policy or your personal data, please contac
 
 ## What Personal Data We Collect
 
-We may collect and process the following categories of data:
+Depending on how you use Gib Flow, we may collect the following information:
 
-### Account Information
+- **Account information:** Name, email address, phone number (if provided) and encrypted password.
+- **Bookings and facility access:** Secure bicycle parking bookings, entry and exit timestamps, access logs and employer-linked permissions where applicable.
+- **Payment information:** Transaction records and billing history. Payment card details are handled by third-party payment providers and are not stored by Gib Flow.
+- **Location data:** Real-time or device location where you grant permission, including location information used for navigation or facility access.
+- **Technical information:** Device type, operating system, app version, IP address, crash reports and diagnostic information.
+- **Communications:** Support messages, feedback and customer service records.
 
-- Full name
-- Email address
-- Phone number (if provided)
-- Password (encrypted and stored securely)
-
-### Booking & Facility Data
-
-- Secure parking bookings
-- Entry and exit timestamps
-- Facility access logs
-- Employer-linked access permissions
-
-### Payment Information
-
-- Payment transaction records
-- Billing history
-
-<div class="alert alert-info not-prose my-4">
-  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="stroke-current h-6 w-6 shrink-0">
-    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-  </svg>
-  <span>Payment card details are processed securely by third-party payment providers and are <strong>not stored by Gib Flow</strong>.</span>
-</div>
-
-### Location Data
-
-- Real-time location (if you grant permission)
-- Device location used for unlocking facilities
-- General navigation data
-
-You can disable location permissions at any time in your device settings.
-
-### Device & Technical Information
-
-- Device type and operating system
-- App version
-- IP address
-- Crash logs and diagnostics
-
-### Communications
-
-- Messages sent to support
-- Feedback submissions
-- Customer service records
+You can manage or disable location permissions through your device settings, although some features may not work without them.
 
 ## How We Use Your Data
 
-We use your data to:
+We use personal data to:
 
-- Create and manage your account
-- Enable secure bicycle parking bookings
-- Provide digital access to facilities
-- Process payments
-- Provide navigation and transport information
+- Create and manage user accounts
+- Provide bookings and digital access to facilities
+- Process payments and maintain transaction records
+- Provide navigation, transport and location-based information
 - Improve app performance and user experience
 - Respond to customer support requests
 - Prevent fraud and ensure security
@@ -199,7 +160,7 @@ We may update this Privacy Policy from time to time. Changes will be published o
     <h3 class="font-semibold text-base-content mb-1">Questions or complaints?</h3>
     <address class="not-italic text-sm text-base-content/80 leading-relaxed">
       <strong>Gib Flow Ltd</strong><br>
-      12/1 Collage Lane, Gibraltar<br>
+      12/1 Collage Lane, Main Street, Gibraltar<br>
       <a href="mailto:info@gibflow.gi" class="link link-primary">info@gibflow.gi</a>
     </address>
     <p class="text-sm text-base-content/60 mt-3">

@@ -2,7 +2,7 @@
 title: "Terms and Conditions"
 description: "Gib Flow Ltd's terms and conditions governing use of the Gib Flow mobile application, secure bicycle parking facilities, and related services in Gibraltar."
 date: 2026-02-23
-lastmod: 2026-02-23
+lastmod: 2026-12-07
 sitemap:
   priority: 0.3
   changefreq: yearly
@@ -15,30 +15,43 @@ keywords: ["Gib Flow terms and conditions", "Gib Flow terms of service", "Gibral
 
 <div class="not-prose mb-8 flex flex-wrap gap-3 items-start">
   <div class="badge badge-primary">Effective: 23 February 2026</div>
-  <div class="badge badge-ghost">Governed by Gibraltar law</div>
+  <div class="badge badge-ghost">Last updated: 7 December 2026</div>
 </div>
 
-These Terms and Conditions govern your access to and use of the Gib Flow mobile application operated by Gib Flow Ltd ("we", "us", "our").
+## Introduction
 
-By downloading, accessing, or using the App, you agree to be bound by these Terms. If you do not agree, you must not use the App.
+These Terms and Conditions govern access to and use of the Gib Flow mobile application (the "App"), operated by Gib Flow Ltd ("we", "us", "our").
 
-## Eligibility
+Gib Flow is a mobility and discovery platform designed to help users navigate Gibraltar, access transport information, discover local businesses and find useful services and facilities.
 
-You must be at least 16 years old to use the App. If you are under 18, you must confirm that you have permission from a parent or legal guardian.
+By downloading or using the App, you agree to these Terms. If you do not agree, you must not use the App.
 
-You must provide accurate, current, and complete information when creating an account.
+## Eligibility and Accounts
 
-## User Accounts
+Certain features, including secure bicycle parking and bookings, may require account registration. You must provide accurate information and are responsible for maintaining the confidentiality of your login details and all activity under your account.
 
-To access certain features — including secure bicycle parking — you must create an account.
+You must be at least 16 years old to register independently. Users under 18 require parental or guardian permission.
 
-You are responsible for:
+Accounts must not be shared or transferred. We reserve the right to suspend accounts where these Terms are breached.
 
-- Maintaining the confidentiality of your login credentials
-- All activities carried out under your account
-- Ensuring your account information remains accurate
+## App Download and Payments
 
-We reserve the right to suspend or terminate accounts that violate these Terms.
+Gib Flow is available for a one-time download and purchase fee of £2.99. This is not a recurring subscription.
+
+Payment is processed through the relevant app store, subject to its payment terms and applicable consumer rights.
+
+The purchase price provides access to the App but does not automatically include additional charges for bookings, facilities or third-party services. Any additional fees will be displayed separately before payment.
+
+Refund requests for app purchases should be directed through the relevant app store, subject to applicable rights and policies.
+
+## App Features and Information
+
+Depending on availability, Gib Flow may provide:
+
+- Live bus tracking, routes, stops and timetables
+- Public parking and electric vehicle charging locations
+- Secure bicycle parking and cycling facilities
+- Walking, running and cycling routes
 
 ## Transport & Real-Time Bus Information
 
@@ -51,17 +64,6 @@ You acknowledge that:
 - Gib Flow does not guarantee accuracy, completeness, or uninterrupted availability of transport data
 
 Users should independently verify critical travel information.
-
-## Fees and Payments
-
-Certain services may require payment (currently a one-time fee of £1.69 for secure parking bookings).
-
-By making a booking, you agree to:
-
-- Pay all applicable fees displayed at the time of booking
-- Provide valid payment information
-
-All payments are non-transferable. Refund policies (if applicable) will be clearly stated within the App. We reserve the right to modify pricing with reasonable notice.
 
 ## Acceptable Use
 
@@ -176,7 +178,7 @@ Nothing in these Terms excludes liability where such exclusion would be unlawful
   <div class="card-body">
     <h3 class="font-semibold text-base-content mb-1">Gib Flow Ltd</h3>
     <address class="not-italic text-sm text-base-content/80 leading-relaxed">
-      12/1 Collage Lane, Main St, Gibraltar<br>
+      12/1 Collage Lane, Main Street, Gibraltar<br>
       <a href="mailto:info@gibflow.gi" class="link link-primary">info@gibflow.gi</a>
     </address>
   </div>
